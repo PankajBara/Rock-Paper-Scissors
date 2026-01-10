@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function getComputerChoise(){
+            const choices = ['rock', 'paper', 'scissors'];
+            const randmIndex = Math.floor(Math.random() * choices.length);
+            return choices[randmIndex];
+        }
+        console.log(getComputerChoise());
+
+        function getHumanChoices(){
+            const choice  = prompt("Enter rock , paper , scissors: ");
+            if(choice == 'rock' || choice == 'paper' || choice == 'scissors'){
+                return choice;
+            }
+            else{
+                return "Invalid choice , please chose the correct option";
+            }
+        }
+        let humanChoice = getHumanChoices();
+        console.log(humanChoice);
+
+        //Declare the players score variables 
+
+        let humanScore = 0.
+        let compterScore = 0;
+
+        // Step 5 : Write the logic to play a single round 
+        
+
+    
+    </script>
+</body>
+</html>
