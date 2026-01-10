@@ -32,8 +32,21 @@
         let compterScore = 0;
 
         // Step 5 : Write the logic to play a single round 
-        
-
+        if(getComputerChoise() === humanChoice){
+            console.log("It's a tie!");
+        }
+        else if(
+            (humanChoice === 'rock' && getComputerChoise() === 'scissors') ||
+            (humanChoice === 'paper' && getComputerChoise() === 'rock') ||
+            (humanChoice === 'scissors' && getComputerChoise() === 'paper')
+        ){
+            console.log("Human wins this round!");
+            humanScore++;
+        }
+        else{
+            console.log("Computer wins this round!");
+            compterScore++;
+        }
     
     </script>
 </body>
